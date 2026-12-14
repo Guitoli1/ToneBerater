@@ -1,0 +1,16 @@
+{
+  "name": "toneberater",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tone-Berater: Amp-Einstellungen fuer Gitarre und Bass",
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --jsx=automatic --outfile=app.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Tone-Berater">
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B4832"/>
+      <stop offset="0.45" stop-color="#5A3E2B"/>
+      <stop offset="1" stop-color="#3F2B1E"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#F7EEDA"/>
+      <stop offset="1" stop-color="#DFCDA6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2A33A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F2A33A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#plate)"/>
+  <rect x="10" y="10" width="492" height="492" rx="104" fill="none" stroke="#2C1E15" stroke-width="20"/>
+
+  <g stroke="#E8D5A8" stroke-linecap="round">
+    <line x1="256" y1="74" x2="256" y2="110" stroke-width="18"/>
+    <line x1="130" y1="130" x2="156" y2="156" stroke-width="16"/>
+    <line x1="382" y1="130" x2="356" y2="156" stroke-width="16"/>
+    <line x1="74" y1="256" x2="110" y2="256" stroke-width="18"/>
+    <line x1="438" y1="256" x2="402" y2="256" stroke-width="18"/>
+    <line x1="130" y1="382" x2="156" y2="356" stroke-width="16"/>
+    <line x1="382" y1="382" x2="356" y2="356" stroke-width="16"/>
+  </g>
+
+  <circle cx="256" cy="256" r="178" fill="url(#glow)"/>
+  <circle cx="256" cy="256" r="152" fill="#2E1F16"/>
+
+  <g transform="rotate(38 256 256)">
+    <circle cx="256" cy="256" r="130" fill="url(#cap)" stroke="#C8A15A" stroke-width="14"/>
+    <circle cx="256" cy="256" r="82" fill="none" stroke="#C8A15A" stroke-width="5" opacity="0.5"/>
+    <rect x="242" y="134" width="28" height="104" rx="14" fill="#1A120D"/>
+  </g>
+
+  <circle cx="256" cy="438" r="21" fill="#F2A33A"/>
+</svg>
